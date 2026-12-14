@@ -1,4 +1,11 @@
 Overview
+
+## Manuscripts and source preservation · 13 December 2026
+
+Two historical editable manuscript variants are present. No corresponding compiled PDF was found in the inspected main tree. Their differing texts are preserved without selecting one as definitive.
+
+[PDF and manuscript catalog](MANUSCRIPTS.md) · [Machine-readable inventory](manuscript_inventory_2026-12-13.json). This reconciliation updates custody and navigation; it does not report a fresh scientific or Lean verification.
+
 This repository contains two versions of the monograph "Out-of-Time-Ordered Echoes in a Quantum-Fractal Tensor Network Framework" by Justin Candler (Nous Enterprises LLC, dated January 16, 2026). The work integrates Google's 2025 OTOC(2) Quantum Echoes experiments with the Quantum-Fractal Tensor Network (QFTN) framework, exploring fractal entropy dissipation, pointer state geometry, spectral dimensions, and more.
 
 V1 (Out_of_Time_Ordered_EchoesV1.pdf): Original version with detailed abstract and core content spanning 30 pages.

@@ -1,0 +1,34 @@
+{
+  "schema": "research-manuscript-inventory-1",
+  "date": "2026-12-13",
+  "repository": "nousentllc/Out-of-Time-Ordered-Echoes",
+  "baseline_main": "2c3e55d4df8e35b9de426870ebcd4ea43e5c665b",
+  "scope": "Two historical editable manuscript variants are present. No corresponding compiled PDF was found in the inspected main tree. Their differing texts are preserved without selecting one as definitive.",
+  "entries": [
+    {
+      "branch": "main",
+      "commit": "2c3e55d4df8e35b9de426870ebcd4ea43e5c665b",
+      "path": "OOTO_Gemini.tex",
+      "bytes": 131093,
+      "git_blob": "b145ac91e0ef3026121219d361ad1e6409a39df8",
+      "origin": "existing remote"
+    },
+    {
+      "branch": "main",
+      "commit": "2c3e55d4df8e35b9de426870ebcd4ea43e5c665b",
+      "path": "OOTO_QFTN_Monograph.tex",
+      "bytes": 129878,
+      "git_blob": "dbbce8c1f45c89f80940b06ea5410332f61ab566",
+      "origin": "existing remote"
+    },
+    {
+      "branch": "main",
+      "commit": "2c3e55d4df8e35b9de426870ebcd4ea43e5c665b",
+      "path": "References.bib",
+      "bytes": 3718,
+      "git_blob": "00f612f8be0a90b47a9ca04366e8e6306ffbe775",
+      "origin": "existing remote"
+    }
+  ],
+  "new_scientific_verification": false
+}
